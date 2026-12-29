@@ -9,3 +9,5 @@ It needs no sign-in or administrator rights, and updates itself.
 
 For personal use. The app is not open source: please do not copy or change it, or pass it on, without the owner's
 permission. It is not investment advice.
+
+Made by [Tanmaym0607](https://github.com/Tanmaym0607) with Claude.
