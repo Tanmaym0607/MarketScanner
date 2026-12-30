@@ -1,8 +1,8 @@
-# Stock Screener
+# Market Scanner
 
 An app for Windows 10 and 11 that looks for growing Indian companies at low prices.
 
-1. Download [Stock-Screener-Setup.exe](https://github.com/Tanmaym0607/StockScreener/releases/latest/download/Stock-Screener-Setup.exe).
+1. Download [Market-Scanner-Setup.exe](../../releases/latest/download/Market-Scanner-Setup.exe).
 2. Open it. If Windows warns about an unknown publisher, choose **More info**, then **Run anyway**.
 
 It needs no sign-in or administrator rights, and updates itself.
